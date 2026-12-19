@@ -6,15 +6,15 @@ The agent converts natural language questions into SQL Server queries, executes 
 
 ## Output Preview
 
-<img width="642" height="660" alt="1" src="https://github.com/user-attachments/assets/a27f3062-5f01-4672-93e6-1b922cf438e8" />
+<img width="480" alt="1" src="https://github.com/user-attachments/assets/a27f3062-5f01-4672-93e6-1b922cf438e8" />
 
-<img width="570" height="573" alt="2" src="https://github.com/user-attachments/assets/cf2611b2-446e-41e5-a5d8-d758afe697a4" />
+<img width="430" alt="2" src="https://github.com/user-attachments/assets/cf2611b2-446e-41e5-a5d8-d758afe697a4" />
 
-<img width="1141" height="375" alt="3" src="https://github.com/user-attachments/assets/78f14aad-8a7c-466a-8e0e-c663d7dd2d8d" />
+<img width="855" alt="3" src="https://github.com/user-attachments/assets/78f14aad-8a7c-466a-8e0e-c663d7dd2d8d" />
 
-<img width="514" height="654" alt="4" src="https://github.com/user-attachments/assets/893df76a-867e-42df-9a64-870456cb7cf6" />
+<img width="385" alt="4" src="https://github.com/user-attachments/assets/893df76a-867e-42df-9a64-870456cb7cf6" />
 
-<img width="1038" height="385" alt="5" src="https://github.com/user-attachments/assets/fd06d8d8-2a2a-4068-9de3-f7a9c001e18b" />
+<img width="780" alt="5" src="https://github.com/user-attachments/assets/fd06d8d8-2a2a-4068-9de3-f7a9c001e18b" />
 
 ## Features
 
