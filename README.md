@@ -6,9 +6,15 @@ The agent converts natural language questions into SQL Server queries, executes 
 
 ## Output Preview
 
-<img width="1838" height="783" alt="1" src="https://github.com/user-attachments/assets/7243fde9-7e71-4c0f-a215-9266d2b56693" />
+<img width="642" height="660" alt="1" src="https://github.com/user-attachments/assets/a27f3062-5f01-4672-93e6-1b922cf438e8" />
 
+<img width="570" height="573" alt="2" src="https://github.com/user-attachments/assets/cf2611b2-446e-41e5-a5d8-d758afe697a4" />
 
+<img width="1141" height="375" alt="3" src="https://github.com/user-attachments/assets/78f14aad-8a7c-466a-8e0e-c663d7dd2d8d" />
+
+<img width="514" height="654" alt="4" src="https://github.com/user-attachments/assets/893df76a-867e-42df-9a64-870456cb7cf6" />
+
+<img width="1038" height="385" alt="5" src="https://github.com/user-attachments/assets/fd06d8d8-2a2a-4068-9de3-f7a9c001e18b" />
 
 ## Features
 
