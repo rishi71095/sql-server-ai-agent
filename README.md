@@ -4,6 +4,12 @@ An AI\-powered SQL Server analytics assistant built using LangChain, OpenAI, SQL
 
 The agent converts natural language questions into SQL Server queries, executes them against a SQL Server database, and returns business\-friendly answers.
 
+## Output Preview
+
+<img width="1838" height="783" alt="1" src="https://github.com/user-attachments/assets/7243fde9-7e71-4c0f-a215-9266d2b56693" />
+
+
+
 ## Features
 
 - Natural language to SQL
